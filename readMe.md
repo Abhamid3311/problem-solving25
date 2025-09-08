@@ -21,3 +21,27 @@
 4. Count how many even numbers are in an array.
 
 5. Find the second largest number in an array.
+
+## Day 3: String Manipulation
+
+Reverse a string without using .reverse().
+
+Check if a string is a palindrome.
+
+Count the number of vowels in a string.
+
+Replace all spaces in a string with -.
+
+Capitalize the first letter of each word.
+
+## Day 4: Object Manipulation
+
+Create a function that takes an object and returns all keys.
+
+Count the frequency of each word in a sentence using an object.
+
+Convert an array of strings into an object with key as value length.
+
+Merge two objects into one.
+
+Find the property with the highest value in an object.
