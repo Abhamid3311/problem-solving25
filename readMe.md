@@ -1,4 +1,4 @@
-## 🔰 Day 1: JS Basics – Variables, Loops, Functions
+## Day 1: JS Basics – Variables, Loops, Functions
 
 1. Write a function that returns the square of a number.
 
@@ -9,9 +9,8 @@
 4. Write a function that returns the sum of numbers in an array.
 
 5. Write a function that counts how many times a letter appears in a string.
-   
 
-## 🔰 Day 2: Array Basics
+## Day 2: Array Basics
 
 1. Find the maximum number in an array.
 
