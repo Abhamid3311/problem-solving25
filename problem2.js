@@ -177,3 +177,34 @@ console.log(countEvenNumberInArray(arr1));
 
 // Example
 console.log(secondLargest([5, 8, 2, 10, 7])); // 8 */
+
+//Write a function that returns the sum of numbers in an array.
+
+const arr1 = [5, 6, 8, 7, 2, 4, 4, 8];
+
+const getSumOfArray = (arr) => {
+  let sum = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+  }
+  return sum;
+};
+
+const removeDupli = (arr) => {
+  let unique = [];
+
+  for (let i = 0; i < arr.length; i++) {
+    if (!unique.includes(arr[i])) {
+      unique.push(arr[i]);
+    }
+  }
+  return unique
+};
+
+const sum = arr1.reduce((total, per) => total + per, 0);
+const remDuplicate = [...new Set(arr1)];
+
+// console.log("Total:", remDuplicate);
+
+console.log(removeDupli(arr1));
